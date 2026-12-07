@@ -6,19 +6,20 @@ import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
 import SectionHeader from "../components/SectionHeader";
 
-import imgKK from "../assets/team/KK.jpg";
-import imgAraash from "../assets/team/Araash.jpg";
-import imgAislinn from "../assets/team/aislinn.jpeg";
-import imgRohan from "../assets/team/Rohan.jpg";
-import imgRyder from "../assets/team/ryder.jpeg";
-import imgAmy from "../assets/team/Amy.jpeg";
-import imgAarav from "../assets/team/AaravPatelPEVCHeadshot.jpg";
-import imgNathaniel from "../assets/team/nathaniel.png";
-import imgJoaquina from "../assets/team/Joaquina.jpg";
-import imgJoe from "../assets/team/Joe.jpeg";
-import imgVictoria from "../assets/team/Victoria.jpeg";
-import imgMihir from "../assets/team/mihir.jpg";
-import imgPlaceholder from "../assets/team/placeholder.svg";
+import imgKK from "../assets/team/2026/kk.jpg";
+import imgAraash from "../assets/team/2026/araash.jpg";
+import imgAislinn from "../assets/team/2026/aislinn.jpg";
+import imgRohan from "../assets/team/2026/rohan.jpg";
+import imgRyder from "../assets/team/2026/ryder.jpg";
+import imgAmy from "../assets/team/2026/amy.jpg";
+import imgAarav from "../assets/team/2026/aarav.jpg";
+import imgNathaniel from "../assets/team/2026/nathaniel.jpg";
+import imgJoaquina from "../assets/team/2026/joaquina.jpg";
+import imgJoe from "../assets/team/2026/joseph.jpg";
+import imgVictoria from "../assets/team/2026/victoria.jpg";
+import imgMihir from "../assets/team/2026/mihir.jpg";
+import imgJoshua from "../assets/team/2026/joshua.jpg";
+import imgGroup from "../assets/team/group-2026.jpg";
 
 import type { StaticImageData } from "next/image";
 
@@ -36,6 +37,7 @@ const executiveBoard: TeamMember[] = [
   // VP, Investment Analysis
   { name: "Nathaniel Seminara", position: "VP, Investment Analysis", bio: "Junior in Wharton from London studying Finance and Statistics. Interned at CD&R and Lazard.", image: imgNathaniel },
   { name: "Aarav Patel", position: "VP, Investment Analysis", bio: "Junior in M&T from CT studying Finance and Computer Science. Interned at D1 Capital and Graham Capital.", image: imgAarav },
+  { name: "Joshua Ng", position: "VP, Investment Analysis", bio: "Sophomore in Huntsman from Singapore studying Finance and International Studies. Interned at Seraya Partners and Singapore EDB.", image: imgJoshua },
   // VP, Corporate Outreach
   { name: "Ryder Katz", position: "VP, Corporate Outreach", bio: "Sophomore in CAS from CA studying Philosophy, Politics, and Economics. Interned at Beach Point Capital.", image: imgRyder },
   { name: "Mihir Kelkar", position: "VP, Corporate Outreach", bio: "Sophomore in Wharton from FL studying Finance and Statistics. Interned at Avendus Capital.", image: imgMihir },
@@ -113,7 +115,7 @@ export default function TeamPage() {
       <Navbar activeLink="/team" />
 
       {/* Header Section */}
-      <section className="px-6 md:px-12 lg:px-20 xl:px-32 pt-16 md:pt-24 pb-12">
+      <section className="px-6 md:px-12 lg:px-20 xl:px-32 pt-10 md:pt-14 pb-8">
         <SectionHeader
           title="Our Team"
           className="mb-8"
@@ -125,9 +127,24 @@ export default function TeamPage() {
         </p>
       </section>
 
-      {/* Team Grid — 2 rows of 6 */}
+      {/* Group Photo */}
+      <section className="px-6 md:px-12 lg:px-20 xl:px-32 pb-10 md:pb-14">
+        <div className="aspect-[16/9] overflow-hidden bg-gray-100 relative animate-page-intro-delay-3">
+          <Image
+            src={imgGroup}
+            alt="The 2026 PEVC executive board"
+            fill
+            priority
+            placeholder="blur"
+            className="object-cover grayscale"
+            sizes="(max-width: 768px) 100vw, (max-width: 1280px) 85vw, 1200px"
+          />
+        </div>
+      </section>
+
+      {/* Team Grid */}
       <section className="px-6 md:px-12 lg:px-20 xl:px-32 pb-24">
-        <div className="grid grid-cols-3 md:grid-cols-6 gap-x-4 md:gap-x-6 gap-y-4 md:gap-y-8">
+        <div className="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-x-4 md:gap-x-6 gap-y-4 md:gap-y-8">
           {executiveBoard.map((member, i) => (
             <div
               key={member.name}
@@ -143,7 +160,7 @@ export default function TeamPage() {
                   alt={member.name}
                   fill
                   className="object-cover object-top grayscale"
-                  sizes="(max-width: 768px) 33vw, 17vw"
+                  sizes="(max-width: 768px) 33vw, (max-width: 1024px) 20vw, 14vw"
                 />
               </div>
               <h3 className="text-sm font-normal text-gray-900 mb-0.5">
