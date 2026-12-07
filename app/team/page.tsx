@@ -115,7 +115,7 @@ export default function TeamPage() {
       <Navbar activeLink="/team" />
 
       {/* Header Section */}
-      <section className="px-6 md:px-12 lg:px-20 xl:px-32 pt-16 md:pt-24 pb-12">
+      <section className="px-6 md:px-12 lg:px-20 xl:px-32 pt-10 md:pt-14 pb-8">
         <SectionHeader
           title="Our Team"
           className="mb-8"
@@ -129,7 +129,7 @@ export default function TeamPage() {
 
       {/* Group Photo */}
       <section className="px-6 md:px-12 lg:px-20 xl:px-32 pb-10 md:pb-14">
-        <div className="aspect-[5/3] w-full max-w-3xl overflow-hidden bg-gray-100 relative animate-page-intro-delay-3">
+        <div className="aspect-[11/5] overflow-hidden bg-gray-100 relative animate-page-intro-delay-3">
           <Image
             src={imgGroup}
             alt="The 2026 PEVC executive board"
@@ -137,7 +137,7 @@ export default function TeamPage() {
             priority
             placeholder="blur"
             className="object-cover grayscale"
-            sizes="(max-width: 768px) 100vw, 768px"
+            sizes="(max-width: 768px) 100vw, (max-width: 1280px) 85vw, 1200px"
           />
         </div>
       </section>
