@@ -129,7 +129,7 @@ export default function TeamPage() {
 
       {/* Group Photo */}
       <section className="px-6 md:px-12 lg:px-20 xl:px-32 pb-10 md:pb-14">
-        <div className="aspect-[5/3] overflow-hidden bg-gray-100 relative animate-page-intro-delay-3">
+        <div className="aspect-[16/9] overflow-hidden bg-gray-100 relative animate-page-intro-delay-3">
           <Image
             src={imgGroup}
             alt="The 2026 PEVC executive board"
