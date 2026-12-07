@@ -37,7 +37,7 @@ const executiveBoard: TeamMember[] = [
   // VP, Investment Analysis
   { name: "Nathaniel Seminara", position: "VP, Investment Analysis", bio: "Junior in Wharton from London studying Finance and Statistics. Interned at CD&R and Lazard.", image: imgNathaniel },
   { name: "Aarav Patel", position: "VP, Investment Analysis", bio: "Junior in M&T from CT studying Finance and Computer Science. Interned at D1 Capital and Graham Capital.", image: imgAarav },
-  { name: "Joshua Ng", position: "VP, Investment Analysis", bio: "Sophomore in Huntsman from Singapore studying Economics and International Studies. Interned at Seraya Partners and Singapore EDB.", image: imgJoshua },
+  { name: "Joshua Ng", position: "VP, Investment Analysis", bio: "Sophomore in Huntsman from Singapore studying Finance and International Studies. Interned at Seraya Partners and Singapore EDB.", image: imgJoshua },
   // VP, Corporate Outreach
   { name: "Ryder Katz", position: "VP, Corporate Outreach", bio: "Sophomore in CAS from CA studying Philosophy, Politics, and Economics. Interned at Beach Point Capital.", image: imgRyder },
   { name: "Mihir Kelkar", position: "VP, Corporate Outreach", bio: "Sophomore in Wharton from FL studying Finance and Statistics. Interned at Avendus Capital.", image: imgMihir },
